@@ -1,0 +1,6 @@
+{
+  "name": "달의 위상 변화 가상 실험실",
+  "description": "중학교 3학년 과학 - 태양, 지구, 달의 위치 관계와 달의 위상 변화를 이해하는 듀얼 뷰 가상 실험실",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
